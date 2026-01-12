@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#6a11cb" />
+  <title>روابط محل القرطاسية</title>
+  <!-- استخدم خط عربي واضح وجميل -->
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      /* ألوان متناسقة لطابع مكتبة/قرطاسية وأدوات هندسية */
+      --bg1:#0f4c81; /* deep blue */
+      --bg2:#2a7f62; /* teal */
+      --card:rgba(255,255,255,0.96);
+      --accent:#ffb703; /* warm accent */
+      --text:#222;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:'Tajawal',system-ui,Arial,"Segoe UI",sans-serif;
+      /* صورة خلفية ديناميكية من Unsplash حسب كلمات البحث "engineering tools" */
+      background:
+        linear-gradient(180deg, rgba(8,12,18,0.65), rgba(8,12,18,0.45)),
+        url('https://source.unsplash.com/featured/?engineering,tools');
+      background-size:cover;
+      background-position:center;
+      background-attachment:fixed;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+    }
+    .wrap{
+      width:100%;
+      max-width:420px;
+      background:var(--card);
+      border-radius:20px;
+      padding:28px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.18);
+      text-align:center;
+      backdrop-filter:blur(6px);
+      border:1px solid rgba(255,255,255,0.6);
+    }
+    .logo{
+      font-size:36px;
+      font-weight:900;
+      letter-spacing:1px;
+      color:var(--bg1);
+      margin:6px 0 16px 0;
+    }
+    .subtitle{color:#444;margin-bottom:18px}
+    .links{display:grid;gap:12px;padding:6px 12px}
+    .btn{
+      display:flex;align-items:center;gap:12px;
+      background:var(--card);
+      border-radius:12px;
+      padding:14px 16px;
+      text-decoration:none;color:var(--text);
+      box-shadow:0 4px 14px rgba(15,15,15,0.06);
+      transition:transform .12s ease, box-shadow .12s ease;
+      border:1px solid rgba(0,0,0,0.04);
+    }
+    .btn:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,10,30,0.12)}
+    .icon{
+      width:36px;height:36px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:18px;color:white;
+      flex-shrink:0
+    }
+    .icon.site{background:linear-gradient(45deg,#355070,#6da3d9)}
+    .icon.map{background:linear-gradient(45deg,#2a7f62,#62c0a7)}
+    .icon.phone{background:linear-gradient(45deg,#ffb703,#f77f00)}
+    .icon.ig{background:linear-gradient(45deg,#d1495b,#f9a03f)}
+    .icon.snap{background:linear-gradient(45deg,#ffd166,#ffb703);color:#111}
+    .small{font-size:13px;color:#666}
+    .shop-name{font-size:22px;font-weight:700;margin:8px 0 4px 0}
+    .note{font-size:12px;color:#6b6b6b;margin-top:16px}
+    @media (prefers-color-scheme: dark){
+      :root{--card:#0f1724;--text:#e6eef8}
+      .wrap{background:linear-gradient(180deg, rgba(10,10,14,0.82), rgba(5,8,12,0.78));color:var(--text)}
+      .subtitle{color:#bfc7cf}
+      .small{color:#aeb6bd}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <!-- عدل القيم التالية لتخصيص الصفحة بسهولة -->
+    <h1 class="logo">قرطاسية النور</h1>
+    <div class="subtitle">كل ما يلزمك من أدوات مدرسية ومكتبية ✨</div>
+
+    <div class="links">
+      <!-- رابط الموقع -->
+      <a class="btn" href="https://example.com" target="_blank" rel="noopener noreferrer">
+        <span class="icon site">🌐</span>
+        <div style="text-align:right">
+          <div>الموقع الإلكتروني</div>
+          <div class="small">example.com</div>
+        </div>
+      </a>
+
+      <!-- الموقع على الخريطة -->
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Riyadh+Saudi+Arabia" target="_blank" rel="noopener noreferrer">
+        <span class="icon map">📍</span>
+        <div style="text-align:right">
+          <div>موقع المحل</div>
+          <div class="small">الرياض - السعودية (اضغط لرؤية الخريطة)</div>
+        </div>
+      </a>
+
+      <!-- رقم التواصل -->
+      <a class="btn" href="tel:+966500000000">
+        <span class="icon phone">📞</span>
+        <div style="text-align:right">
+          <div>اتصل الآن</div>
+          <div class="small">+966 50 000 0000</div>
+        </div>
+      </a>
+
+      <!-- انستغرام -->
+      <a class="btn" href="https://instagram.com/your_instagram" target="_blank" rel="noopener noreferrer">
+        <span class="icon ig">ig</span>
+        <div style="text-align:right">
+          <div>حساب الانستا</div>
+          <div class="small">@your_instagram</div>
+        </div>
+      </a>
+
+      <!-- سناب -->
+      <a class="btn" href="https://www.snapchat.com/add/your_snap" target="_blank" rel="noopener noreferrer">
+        <span class="icon snap">👻</span>
+        <div style="text-align:right">
+          <div>حساب السناب</div>
+          <div class="small">your_snap</div>
+        </div>
+      </a>
+    </div>
+
+    <p class="note">كل ما تحتاجه للكتابة والتعلّم في مكان واحد
+لأن التميّز يبدأ من أدواتك
+</p>
+  </main>
+</body>
+</html>
